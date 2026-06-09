@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caderno de Rede - Aula 12</title>
+</head>
+<body>
+    <section id="aula-12">
+        <h1>Módulo de Redes - Aula 12: Rede Wireless</h1>
+        
+        <article id="principios-wifi">
+            <h2>Wi-Fi</h2>
+            <p>Vamos começar com alguns princípios básicos do Wi-Fi. Uma rede sem fio usa ondas de rádio, da mesma forma que os telefones celulares, televisões e rádios. Na verdade, a comunicação ao longo da rede sem fio é muito parecida com a comunicação de rádio emissor-receptor.</p>
+            <ol>
+                <li>O adaptador sem fio traduz para o computador os dados na forma de um sinal de rádio e os transmite usando uma antena.</li>
+                <li>O roteador sem fio recebe o sinal e o decodifica. <cite>201</cite></li>
+            </ol>
+        </article>
+        
+        <article id="tecnologias-wireless">
+            <h2>Tecnologias Sem Fio <cite>204, 216</cite></h2>
+            
+            <h3>Infravermelho (IR) <cite>205</cite></h3>
+            <p>O infravermelho é uma tecnologia baseada em emissão de luz. <cite>206</cite> Taxas de 4 Mbps podem ser alcançadas, embora o throughput (quantidade de dados transferidos de um lugar a outro) nominal seja de 115 kbps, o que é bom para troca de dados entre dispositivos portáteis (handhelds).</p>
+            
+            <h3>Bluetooth <cite>208</cite></h3>
+            <p>Bluetooth é um padrão global de comunicação sem fio e de baixo consumo de energia que permite a transmissão de dados entre dispositivos compatíveis com a tecnologia. <cite>209</cite> Para isso, uma combinação de hardware e software é utilizada para permitir essa comunicação entre os mais diferentes tipos de aparelhos. <cite>210</cite></p>
+            <p>A transmissão de dados é feita através de radiofrequência, permitindo que um dispositivo detecte o outro independente de suas posições, desde que estejam dentro de um limite de proximidade. <cite>211</cite> Para que seja possível atender os mais variados tipos de dispositivos, o alcance máximo do Bluetooth foi dividido em três classes: <cite>212</cite></p>
+            <ul>
+                <li>Classe 1: Potência máxima de 100 mW, alcance de até 100 metros.</li>
+                <li>Classe 2: Potência máxima de 2,5 mW, alcance de até 10 metros. <cite>214</cite></li>
+                <li>Classe 3: Potência máxima de 1 mW, alcance de até 1 metro.</li>
+            </ul>
+            
+            <h3>WiMAX</h3>
+            <p>WiMAX é um acrônimo para Worldwide Interoperability for Microwave Access (Interoperabilidade Mundial para Acesso por Micro-ondas). <cite>218</cite> Trata-se de uma tecnologia de banda larga sem fio, capaz de atuar como alternativa a tecnologias como cabo e DSL na construção de redes comunitárias e provimento de acesso de última milha. <cite>219</cite></p>
+            <p>Em teoria, espera-se que equipamentos WiMAX tenham alcance de até 50 km e banda passante de até 70 Mbps. <cite>220</cite> O alcance depende da banda, do alcance dos equipamentos e da frequência usados, bem como da existência ou não de visada (o que significa dizer: se a antena de um ponto consegue "ver" a antena de outro, sem obstáculos no caminho, como construções, montanhas, etc.). <cite>223, 232</cite></p>  
+        </article>
+        
+        <article id="hardware-wireless">
+            <h2>Tipos de Placas e Equipamentos</h2>
+            <p>Com relação às placas, é possível encontrar tanto placas PC Card, Express Mini ou Mini PCI para notebooks, quanto placas PCI e USB para micros desktop. <cite>224</cite> Existem inclusive placas ultracompactas que podem ser instaladas em um slot SD, destinadas a Palmtops.</p>
+            
+            <h3>O que é necessário para a montagem de uma rede?</h3>
+            
+            <h4>1: Ponto de Acesso (Access Point)</h4>
+            <p>O ponto de acesso pode ser então configurado para compartilhar a conexão entre os micros da rede (tanto os ligados nas portas do switch quanto os clientes wireless), com direito a DHCP e outros serviços. Na maioria dos casos, estão disponíveis apenas as funções mais básicas, mas muitos roteadores incorporam recursos como firewall, VPN e controle de acesso; porém, alguns incluem modem ADSL para conexão com a internet.</p>
+            
+            <h4>2: Roteadores 3G</h4>
+            <p>Embora mais raros, você vai encontrar também roteadores com modems 3G integrados (chamados de cellular routers ou 3G routers) que permitem conectar via EVDO (Vivo) ou UMTS/EDGE/GPRS (Claro, TIM e outras) usando um plano de dados. O modem pode ser tanto integrado diretamente à placa principal quanto, mais comumente, instalado em um slot PC Card.</p>
+        </article>
+        
+        <article id="protocolos-wireless">
+            <h2>Protocolos e Padrões IEEE</h2>
+            
+            <h3>802.11a</h3>
+            <p>Chega a alcançar velocidades de 54 Mbps dentro dos padrões IEEE e de 72 a 108 Mbps por fabricantes não padronizados. Esta rede opera na frequência de 5 GHz e inicialmente suporta 64 pontos por Ponto de Acesso (AP). As suas principais vantagens são a velocidade, a gratuidade da frequência que é usada e a ausência de interferências. A maior desvantagem é a incompatibilidade com os padrões mais antigos no que diz respeito aos APs 802.11b, g e n. Quanto aos clientes, o padrão 802.11a é compatível com os dois protocolos.</p>
+            
+            <h3>802.11b <cite>264</cite></h3>
+            <p>Com um alcance menor do que o 802.11a, possui uma velocidade de 11 Mbps padronizada pelo IEEE (Instituto de Engenheiros Eletricistas e Eletrônicos) e uma velocidade de 22 Mbps, oferecida por alguns fabricantes não padronizados. <cite>265</cite> Opera na frequência de 2.4 GHz. <cite>266</cite> Inicialmente, suporta 32 utilizadores por ponto de acesso. <cite>266</cite> Um ponto negativo neste padrão é a alta interferência tanto na transmissão como na recepção de sinais, porque funciona a 2.4 GHz, frequência equivalente à dos telefones móveis, fornos micro-ondas e dispositivos Bluetooth. <cite>267</cite> O aspecto positivo é o baixo preço dos seus dispositivos, a largura de banda gratuita, bem como a disponibilidade mundial. <cite>268</cite> O 802.11b é amplamente utilizado por provedores de internet sem fio. <cite>269</cite></p>
+        </article>
+
+        <article id="topologias-wireless">
+            <h2>Topologia de Redes Sem Fio <cite>271</cite></h2>
+            <ul>
+                <li><strong>BSS:</strong> Significa Basic Service Set - corresponde a uma célula de comunicação wireless. <cite>272, 274</cite></li>
+                <li><strong>STA:</strong> Significa Stations - são as estações de trabalho que se comunicam entre si dentro da BSS. <cite>275, 276</cite> STA (Wireless LAN Stations) são os diversos clientes da rede. <cite>273</cite></li>
+                <li><strong>AP:</strong> Significa Access Point - funciona como uma ponte entre a rede wireless e a rede tradicional. <cite>277, 278</cite> Coordena a comunicação entre as STAs dentro da BSS. <cite>279</cite></li>
+                <li><strong>ESS:</strong> Significa Extended Service Set - consiste em várias células BSS vizinhas que se interceptam e cujos APs estão conectados a uma mesma rede tradicional. <cite>280, 281</cite> Nestas condições, uma STA pode movimentar-se de um BSS para outro permanecendo conectada à rede. <cite>282</cite> Este processo é denominado Roaming. <cite>282</cite></li>
+            </ul>
+        </article>
+
+        <article id="configuracoes-wireless">
+            <h2>Configuração <cite>284</cite></h2>
+            
+            <h3>AD-HOC <cite>285</cite></h3>
+            <p>É quando você tem em mãos dois notebooks com placas wireless. <cite>286</cite> Um deles pode ser ligado ao modem ADSL (com fio) para acessar a internet e compartilhar a conexão com o segundo usando a placa wireless, que fica livre dos fios. <cite>287</cite></p>
+            
+            <h3>Infrastructure Mode <cite>288</cite></h3> 
+            <p>Na configuração Infrastructure Mode, a rede possui pontos de acesso (AP = Access Point) fixos que conectam a rede sem fio à rede convencional e estabelecem a comunicação entre os diversos clientes. <cite>289</cite></p>
+        </article>
+
+        <article id="exercicios-wireless">
+            <h2>Exercícios <cite>244, 290</cite></h2> 
+            
+            <h3>Parte 1 <cite>244</cite></h3>
+            <p>Vimos que alguns pontos de acesso usam certas funcionalidades, mas para que elas servem? <cite>245</cite></p>
+            <ul>
+                <li>PPPoE <cite>246</cite></li>
+                <li>NAT <cite>247</cite></li>
+                <li>Ethernet Switching <cite>248</cite></li>
+                <li>Servidores Virtuais <cite>249</cite></li>
+                <li>Serviços de impressão <cite>250</cite></li>
+                <li>VPN <cite>251</cite></li> 
+                <li>DHCP <cite>252</cite></li> 
+                <li>Firewall <cite>253</cite></li>
+            </ul>
+            
+            <h3>Parte 2 <cite>290</cite></h3>
+            <ol>
+                <li>O que é Wireless Bluetooth? <cite>291</cite></li> 
+                <li>O que é Wireless Infravermelho? <cite>292</cite></li>
+                <li>O que é Wireless Rádio? <cite>293</cite></li> 
+                <li>O que é Wireless Laser? <cite>294</cite></li>
+            </ol>        
+        </article>
+    </section>
+</body>
+</html>

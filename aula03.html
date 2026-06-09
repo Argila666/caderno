@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Caderno de Redes - Aula 03</title>
+</head>
+<body>
+
+    <section id="aula-03">
+        <h1>Módulo de Rede - Aula 03</h1>
+
+        <article>
+            <h2>TCP/IP</h2>
+            <p>O conjunto de protocolos do TCP/IP é baseado em quatro camadas, onde cada qual é responsável por executar funções específicas de rede, e envolve diversos protocolos. (não confundir camadas com classes)</p>
+            <ul>
+                <li>Aplicação</li>
+                <li>Transporte</li>
+                <li>Internet</li>
+                <li>Interface com a rede</li>
+            </ul>
+        </article>
+
+        <article>
+            <h2>Como funciona o protocolo TCP/IP</h2>
+            <p>Como falado na aula passada, o TCP/IP é o código de identificação do computador na rede. Mais como funciona o protocolo TCP/IP.</p>
+            <p>O TCP/IP na verdade é a junção de dois protocolos, o TCP e o IP, que unidos fica uma poderosa ferramenta.</p>
+            
+            <h3>TCP</h3>
+            <p>O TCP pega os arquivos que são enviados para outras máquinas e separa-os em pacotes, e quando estes pacotes chegam à máquina devida, o TCP remonta os arquivos.</p>
+            
+            <h3>IP</h3>
+            <p>Já o IP tem a função de identificar corretamente para qual máquina o arquivo está sendo enviado, para que não haja erro ao enviar os pacotes.</p>
+        </article>
+
+        <article>
+            <h2>CLASSES</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Classes</th>
+                        <th>Endereço mais baixo</th>
+                        <th>Endereço mais alto</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>A</td>
+                        <td>1.0.0.0</td>
+                        <td>126.0.0.0</td>
+                    </tr>
+                    <tr>
+                        <td>B</td>
+                        <td>128.1.0.0</td>
+                        <td>191.255.0.0</td>
+                    </tr>
+                    <tr>
+                        <td>C</td>
+                        <td>192.0.1.0</td>
+                        <td>223.255.255.0</td>
+                    </tr>
+                    <tr>
+                        <td>D</td>
+                        <td>224.0.0.0</td>
+                        <td>239.255.255.255</td>
+                    </tr>
+                    <tr>
+                        <td>E</td>
+                        <td>240.0.0.0</td>
+                        <td>255.255.255.254</td>
+                    </tr>
+                </tbody>
+            </table>
+        </article>
+
+        <article>
+            <h2>Exercício</h2>
+            <p>Desenvolva uma rede com a Topologia Estrela, com seis computadores interligados por um (Hub ou Switch), com conexão com a Internet, conectado a uma impressora, indicando o número de IP de cada máquina e a Classe desse IP.</p>
+        </article>
+    </section>
+
+</body>
+</html>
